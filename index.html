@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>N-Queens AI Solver</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>N-Queens <span>AI Solver</span></h1>
+        <p>Solving the 8-Queens Problem using AI Search Algorithms</p>
+    </header>
+
+    <!-- Algorithm Selection -->
+
+    <section class="algorithm-section">
+
+        <h2>Select Algorithm</h2>
+
+        <select id="algorithmSelect">
+            <option value="genetic">Genetic Algorithm</option>
+            <option value="bfs">Breadth First Search (BFS)</option>
+            <option value="dfs">Depth First Search (DFS)</option>
+            <option value="alphabeta">Alpha-Beta Pruning (Game)</option>
+        </select>
+
+        <p id="algorithmDescription">
+            Uses selection, crossover and mutation to find a solution.
+        </p>
+
+    </section>
+
+    <!-- Main Content -->
+
+    <main class="container">
+
+        <!-- Chessboard -->
+
+        <section class="board-section">
+
+            <div class="section-title">
+                <h2>Chessboard</h2>
+                <span id="status">Ready to solve</span>
+            </div>
+
+            <div id="board" class="board"></div>
+
+            <div class="buttons">
+
+                <button id="solveBtn">Start Solving</button>
+
+                <button id="testBtn" class="secondary">
+                    Run 10 Tests
+                </button>
+
+                <button id="resetBtn" class="reset">
+                    Reset
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <h2>Algorithm Statistics</h2>
+
+            <div class="stat-card">
+                <span>Generation / Depth</span>
+                <strong id="generation">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Conflicts</span>
+                <strong id="conflicts">28</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Fitness</span>
+                <strong id="fitness">0 / 28</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Best Solution</span>
+                <strong id="solution">Not Found</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Nodes Explored</span>
+                <strong id="nodesExplored">0</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Execution Time</span>
+                <strong id="executionTime">0 ms</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Peak Stored States (Estimate)</span>
+                <strong id="memoryUsage">0</strong>
+            </div>
+
+            <div class="progress-container">
+
+                <div class="progress-label">
+                    <span>Fitness Progress</span>
+                    <span id="progressText">0%</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div id="progress" class="progress"></div>
+                </div>
+
+            </div>
+
+            <div class="test-result" id="testResult">
+                Select an algorithm and start solving.
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Algorithm Comparison -->
+
+    <section class="comparison-section">
+
+        <h2>Algorithm Comparison</h2>
+
+        <div class="comparison-table">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Algorithm</th>
+                        <th>Execution Time</th>
+                        <th>Nodes Explored</th>
+                        <th>Peak States</th>
+                        <th>Result</th>
+                    </tr>
+                </thead>
+
+                <tbody id="comparisonBody">
+
+                    <tr>
+                        <td>Genetic Algorithm</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>Not Run</td>
+                    </tr>
+
+                    <tr>
+                        <td>BFS</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>Not Run</td>
+                    </tr>
+
+                    <tr>
+                        <td>DFS</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>Not Run</td>
+                    </tr>
+
+                    <tr>
+                        <td>Alpha-Beta (Game)</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>Not Run</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>
+            Artificial Intelligence Project | AI Algorithms
+            <br><br>
+            Made By Eng/ Eiad
+        </p>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
